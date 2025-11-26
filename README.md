@@ -1,6 +1,6 @@
 # Comprehensive Report on the Fundamentals of Generative AI and Large Language Models (LLMs)
-# NAME : NIVETHA K
-# REG NO : 212222230102
+# NAME : MONISH J
+# REG NO : 212223060171
 
 # Aim: To create a Comprehensive Report on the Fundamentals of Generative AI and Large Language Models (LLMs)
 Experiment:
